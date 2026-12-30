@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "kinetixdigitalpvtltd",
+    "site": "kinatixdigitalpvtltd",
     "public": "public",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"]
   }
