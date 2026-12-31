@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kinetix Digital PVT LTD | Technology & Digital Solutions</title>
-<meta name="description" content="Kinetix Digital PVT LTD is a technology company focused on web development, app development, digital services and online platforms like BasicEarnPK.">
-<meta name="keywords" content="Kinetix Digital, Kinetix Digital PVT LTD, Web Development, App Development, BasicEarnPK, Digital Services Pakistan">
+<meta name="description" content="Kinetix Digital PVT LTD is a technology company focused on web development, app development, digital services and online platforms like BasicEarnPK and Nexzin AI.">
+<meta name="keywords" content="Kinetix Digital, Kinetix Digital PVT LTD, Web Development, App Development, BasicEarnPK, Nexzin AI, AI Chatbot, AI Image Generation, Digital Services Pakistan">
 <meta name="author" content="Kinetix Digital PVT LTD">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#080d1c">
@@ -26,7 +26,10 @@
   "logo": "https://basepic.com/b7FJ6gYF.png",
   "description": "Technology company focused on web development, app development and digital services.",
   "founder": {"@type": "Person", "name": "Abdul Wahab"},
-  "brand": {"@type": "Brand", "name": "BasicEarnPK", "logo": "https://basepic.com/5XCnNgR2.png"}
+  "brand": [
+    {"@type": "Brand", "name": "BasicEarnPK", "logo": "https://basepic.com/5XCnNgR2.png"},
+    {"@type": "Brand", "name": "Nexzin AI"}
+  ]
 }
 </script>
 <style>
@@ -51,6 +54,8 @@ nav a{color:#b8c4dc}nav a:hover{color:#43b8ff}
 .btn:hover{background:#0868ba;transform:translateY(-2px)}
 .btn-outline{background:transparent;border:1px solid #42b7ff}
 .btn-green{background:#16a34a}
+.btn-purple{background:linear-gradient(90deg,#7c3aed,#2563eb)}
+.btn-purple:hover{background:linear-gradient(90deg,#6d28d9,#1d4ed8)}
 .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:35px}
 .hero-stat{background:#ffffff10;border:1px solid #ffffff22;border-radius:13px;padding:15px 8px}
 .hero-stat b{display:block;font-size:20px;color:#56baff}
@@ -68,13 +73,19 @@ section{padding:80px 7%}
 .card h3{margin-bottom:10px;color:#56baff}
 .card p{color:#b1bfd5;font-size:14px}
 .card ul{color:#b1bfd5;font-size:13px;margin:12px 0 0 18px;line-height:2}
-.product{background:linear-gradient(120deg,#102b4d,#101a31);border:1px solid #24466c;border-radius:18px;padding:42px 30px;text-align:center;max-width:800px;margin:auto}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1050px;margin:auto}
+.product{background:linear-gradient(120deg,#102b4d,#101a31);border:1px solid #24466c;border-radius:18px;padding:42px 30px;text-align:center}
 .product img{width:92px;height:92px;object-fit:cover;border-radius:20px;margin-bottom:16px}
 .product h3{font-size:32px;color:#55bdff}
 .product h3 span{color:#22c55e}
 .product p{color:#c0cee3;margin:15px auto;max-width:620px}
 .product-features{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0}
 .product-features span{background:#ffffff12;border:1px solid #ffffff22;padding:7px 13px;border-radius:20px;font-size:12px;font-weight:bold}
+.nexzin{background:linear-gradient(120deg,#2e1065,#101a31);border-color:#6d28d9}
+.nexzin h3{color:#c4b5fd}
+.nexzin h3 span{color:#38bdf8}
+.nexzin-logo{width:92px;height:92px;border-radius:20px;margin:0 auto 16px;display:grid;place-items:center;font-size:42px;background:linear-gradient(135deg,#7c3aed,#2563eb)}
+.coming-badge{display:inline-block;background:#facc15;color:#111;padding:6px 16px;border-radius:20px;font-size:12px;font-weight:bold;margin-bottom:12px}
 .leaders{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;max-width:850px;margin:auto}
 .founder-box{padding:32px;background:#101b32;border:1px solid #243b59;border-radius:15px;text-align:center}
 .founder-box img{width:135px;height:135px;object-fit:cover;border-radius:18px;border:4px solid #233654;margin-bottom:15px}
@@ -133,11 +144,11 @@ section{padding:60px 6%}
 <h1>Building <span>Digital</span><br>Experiences.</h1>
 <p>Welcome to Kinetix Digital PVT LTD — a technology-focused company working towards innovative digital experiences, modern websites, mobile applications and trusted online platforms.</p>
 <a href="#services" class="btn">Explore Services</a>
-<a href="#products" class="btn btn-green">Our Product</a>
+<a href="#products" class="btn btn-green">Our Products</a>
 <a href="#about" class="btn btn-outline">About Company</a>
 <div class="hero-stats">
 <div class="hero-stat"><b>6+</b><span>Digital Services</span></div>
-<div class="hero-stat"><b>1</b><span>Live Product</span></div>
+<div class="hero-stat"><b>2</b><span>Products</span></div>
 <div class="hero-stat"><b>24/7</b><span>Support Effort</span></div>
 <div class="hero-stat"><b>100%</b><span>Mobile Friendly</span></div>
 </div>
@@ -150,6 +161,7 @@ section{padding:60px 6%}
 <p>Kinetix Digital PVT LTD is a technology-focused digital company founded by Abdul Wahab. Our focus is on developing useful websites, mobile applications and digital platforms that are simple, modern and easy for every user to understand.</p>
 <p>We believe technology should make people's lives easier, not more complicated. That is why every product we build is designed with clean design, fast speed, mobile-friendly layout and clear information.</p>
 <p>Our first live product is <b>BasicEarnPK</b>, an online earning platform made for users in Pakistan. Through BasicEarnPK, users can complete tasks, use the offerwall and withdraw from only $1 through FaucetPay, CWallet and Crypto.</p>
+<p>Our next product is <b>Nexzin AI</b>, an artificial intelligence platform with an AI chatbot, image generation and a powerful Pro Model. Coming soon in 5 days.</p>
 <p>Our mission is to build trusted digital platforms. Our vision is to grow Kinetix Digital into a strong Pakistani technology brand that people can trust.</p>
 <p style="color:#facc15;font-weight:bold">Company Registration Application Submitted — official registration details will be updated after completion.</p>
 </div>
@@ -160,8 +172,8 @@ section{padding:60px 6%}
 <div class="cards">
 <div class="card"><div class="icon">🌐</div><h3>Web Development</h3><p>Modern, responsive and user-friendly websites for businesses, companies and personal brands.</p><ul><li>Business websites</li><li>Company websites</li><li>Landing pages</li><li>Portfolio websites</li></ul></div>
 <div class="card"><div class="icon">📱</div><h3>App Development</h3><p>Mobile application concepts and digital application solutions with clean and simple design.</p><ul><li>Android apps</li><li>Web apps</li><li>User-friendly design</li><li>Fast performance</li></ul></div>
-<div class="card"><div class="icon">💡</div><h3>Digital Services</h3><p>Technology-driven online platforms and complete digital solutions for online businesses.</p><ul><li>Digital tools</li><li>Online systems</li><li>Business solutions</li><li>Platform support</li></ul></div>
-<div class="card"><div class="icon">⚙️</div><h3>Platform Development</h3><p>Building and improving useful online platforms and services like BasicEarnPK.</p><ul><li>Task platforms</li><li>User dashboards</li><li>Admin systems</li><li>Payment systems</li></ul></div>
+<div class="card"><div class="icon">🤖</div><h3>Artificial Intelligence</h3><p>AI chatbot and AI image generation solutions through our upcoming platform Nexzin AI.</p><ul><li>AI chatbot</li><li>Image generation</li><li>Pro Model</li><li>Smart automation</li></ul></div>
+<div class="card"><div class="icon">⚙️</div><h3>Platform Development</h3><p>Building and improving useful online platforms and services like BasicEarnPK and Nexzin AI.</p><ul><li>Task platforms</li><li>AI platforms</li><li>User dashboards</li><li>Payment systems</li></ul></div>
 <div class="card"><div class="icon">🎨</div><h3>UI / UX Design</h3><p>Clean, simple and attractive designs that every user can understand without confusion.</p><ul><li>Website design</li><li>App design</li><li>Logo placement</li><li>Mobile design</li></ul></div>
 <div class="card"><div class="icon">🎧</div><h3>Support &amp; Management</h3><p>Platform maintenance, updates, improvements and user support after launch.</p><ul><li>Website updates</li><li>Bug fixing</li><li>User support</li><li>Platform management</li></ul></div>
 </div>
@@ -180,7 +192,9 @@ section{padding:60px 6%}
 </section>
 
 <section id="products">
-<div class="section-title"><h2>Our Product</h2><p>Introducing our digital platform.</p></div>
+<div class="section-title"><h2>Our Products</h2><p>Introducing our digital platforms.</p></div>
+<div class="products">
+
 <div class="product">
 <img src="https://basepic.com/5XCnNgR2.png" alt="BasicEarnPK Logo">
 <h3>BasicEarn<span>PK</span></h3>
@@ -193,6 +207,24 @@ section{padding:60px 6%}
 <span>⚡ FaucetPay &amp; Crypto</span>
 </div>
 <a href="https://basicearnpk.web.app/index.html" class="btn btn-green">Visit BasicEarnPK →</a>
+</div>
+
+<div class="product nexzin">
+<div class="nexzin-logo">🤖</div>
+<div><span class="coming-badge">🚀 COMING SOON IN 5 DAYS</span></div>
+<h3>Nexzin <span>AI</span></h3>
+<p>Nexzin AI is our upcoming artificial intelligence platform, developed under Kinetix Digital PVT LTD. Chat with smart AI, generate amazing images and experience the power of our Pro Model.</p>
+<div class="product-features">
+<span>💬 AI Chatbot</span>
+<span>🖼️ Image Generation</span>
+<span>💎 Pro Model</span>
+<span>⚡ Fast &amp; Smart</span>
+<span>📱 Mobile Friendly</span>
+<span>🇵🇰 Made in Pakistan</span>
+</div>
+<a href="#products" class="btn btn-purple">🚀 Coming Soon in 5 Days</a>
+</div>
+
 </div>
 </section>
 
@@ -219,7 +251,7 @@ section{padding:60px 6%}
 <img src="https://basepic.com/5tBZJNRn.png" alt="Abdul Wahab - Chief Executive Officer">
 <h3>Abdul Wahab</h3>
 <div class="role">Founder &amp; CEO | Web &amp; App Developer</div>
-<p>Focused on building digital products, websites and applications, including BasicEarnPK.</p>
+<p>Focused on building digital products, websites and applications, including BasicEarnPK and Nexzin AI.</p>
 </div>
 </div>
 </section>
@@ -229,6 +261,7 @@ section{padding:60px 6%}
 <div class="faq">
 <details><summary>What is Kinetix Digital PVT LTD?</summary><p>Kinetix Digital PVT LTD is a technology company focused on web development, app development, digital services and online platforms.</p></details>
 <details><summary>What is BasicEarnPK?</summary><p>BasicEarnPK is our online earning platform where users complete tasks and withdraw from only $1 through FaucetPay, CWallet and Crypto.</p></details>
+<details><summary>What is Nexzin AI?</summary><p>Nexzin AI is our upcoming artificial intelligence platform with an AI chatbot, image generation and a powerful Pro Model. It is coming soon in 5 days.</p></details>
 <details><summary>Do you make websites for other businesses?</summary><p>Yes. We make business websites, company websites, landing pages and portfolio websites.</p></details>
 <details><summary>Is the company registered?</summary><p>The company registration application has been submitted. Official registration details will be updated on this page after completion.</p></details>
 <details><summary>How can I contact Kinetix Digital?</summary><p>You can contact us through email, WhatsApp or Facebook given below.</p></details>
@@ -240,14 +273,15 @@ section{padding:60px 6%}
 <h2>کینیٹکس ڈیجیٹل کے بارے میں</h2>
 <p>کینیٹکس ڈیجیٹل پرائیویٹ لمیٹڈ ایک ٹیکنالوجی کمپنی ہے، جس کا مقصد جدید ویب سائٹس، موبائل ایپلیکیشنز اور قابلِ اعتماد آن لائن پلیٹ فارمز بنانا ہے۔</p>
 <p>بیسک ارن پی کے ہمارا آن لائن ارننگ پلیٹ فارم ہے، جہاں صارفین ٹاسک مکمل کر کے صرف 1 ڈالر سے رقم نکلوا سکتے ہیں۔</p>
+<p>نیکزن اے آئی ہمارا نیا مصنوعی ذہانت کا پلیٹ فارم ہے، جس میں اے آئی چیٹ بوٹ، امیج جنریشن اور پرو ماڈل شامل ہے۔ یہ 5 دن میں آ رہا ہے۔</p>
 <p>ہمارا مقصد ایمان داری، شفافیت اور صارف کے اعتماد کے ساتھ آگے بڑھنا ہے۔ کمپنی کی رجسٹریشن کی درخواست جمع ہو چکی ہے۔</p>
 </div>
 </section>
 
 <section class="contact" id="contact">
-<div class="section-title"><h2>Connect With Us</h2><p>Explore our company and digital platform.</p></div>
+<div class="section-title"><h2>Connect With Us</h2><p>Explore our company and digital platforms.</p></div>
 <p>Company: <b>Kinetix Digital PVT LTD</b></p>
-<p>Product: <b>BasicEarnPK</b></p>
+<p>Products: <b>BasicEarnPK</b> | <b>Nexzin AI (Coming Soon)</b></p>
 <p>Email: <a href="mailto:basicearn.support@gmail.com" style="color:#42b7ff">basicearn.support@gmail.com</a></p>
 <a href="mailto:basicearn.support@gmail.com" class="btn">Email Us</a>
 <a href="https://wa.me/923135129760" target="_blank" rel="noopener noreferrer" class="btn btn-outline">WhatsApp</a>
@@ -257,7 +291,7 @@ section{padding:60px 6%}
 
 <footer>
 <p>© <span id="year"></span> Kinetix Digital PVT LTD. All Rights Reserved.</p>
-<p>BasicEarnPK | Technology • Innovation • Digital Solutions</p>
+<p>BasicEarnPK | Nexzin AI | Technology • Innovation • Digital Solutions</p>
 <p>Pakistan Zindabad 🇵🇰</p>
 <p><a href="#home">Home</a> | <a href="#about">About</a> | <a href="#services">Services</a> | <a href="#contact">Contact</a></p>
 </footer>
